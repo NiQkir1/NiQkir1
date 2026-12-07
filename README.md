@@ -93,6 +93,10 @@
 
 ### 🚀 Ключевые проекты
 
+- **[BankHack — Corporate Bank AI Assistant (СберБизнес РБ)](https://github.com/NiQkir1/banchack)**  
+  Корпоративный веб/мобильный бизнес-банк в стиле СберБизнес (BYN/USD) с **Multi-Step AI-ассистентом (22 B2B-инструмента)**, доменной моделью платёжных документов `PAYDOCBY`, строгим контуром **Zero-PII-to-LLM (`AES-256-GCM` + Fail-Closed DLP + LLM-as-a-Judge в Langfuse)**, двухфазным **HITL 2.0** подтверждением, 4-ролевым RBAC, живым поиском по дереву ЕРИП (`raschet.by`), интерактивными слайдбарами в чате и локальным браузерным OCR (`tesseract.js`).  
+  *Стек:* `.NET 9`, `Angular 19`, `PostgreSQL 16`, `Langfuse`, `Grafana / Loki`, `Docker Compose`, `NVIDIA NIM`.
+
 - **[Enterprise RAG Knowledge Base Pipeline](https://github.com/NiQkir1/rag-knowledge-pipeline)**  
   Масштабируемый пайплайн корпоративной базы знаний с обязательным циклом извлечения Q&A и **независимым сервисом верификации источников (Source Verification Service / «детектор лжи»)**. Исключает галлюцинации LLM, рассчитывает Grounding Score и выполняет пофактовую сверку с оригиналом.  
   *Стек:* `.NET 9`, `Python (FastAPI)`, `PostgreSQL 16 (pgvector)`, `Redpanda (Kafka)`, `MinIO S3`, `Ollama`.
