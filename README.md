@@ -1,7 +1,7 @@
 <div align="center">
 
 # Привет, я Кирилл Чечулин
-### Software Engineer (.NET • Go • AI Systems) с коммерческим опытом
+### Software Engineer (AI Systems)
 
 [![Telegram](https://img.shields.io/badge/Telegram-@rustyspy-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/rustyspy)
 [![Email](https://img.shields.io/badge/Email-jotrykastik@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jotrykastik@gmail.com)
@@ -13,7 +13,7 @@
 ---
 
 <p align="center">
-  Инженер-разработчик бэкенд-систем и распределенных сервисов на <b>.NET (C#)</b> и <b>Go (Golang)</b>.<br/>
+  Инженер-разработчик бэкенд-систем и распределенных сервисов
   Проектирую масштабируемые архитектуры (<b>Clean Architecture</b>, <b>CQRS</b>, <b>Microservices</b>, <b>Event-Driven</b>),<br/>
   а также разрабатываю надежные <b>AI-системы</b>, <b>RAG-пайплайны</b> и многопоточные краулеры.
 </p>
@@ -28,11 +28,11 @@
   <tr>
     <td align="center" width="150"><b>Языки</b></td>
     <td>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+      <img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++"/>
       <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" alt="C#"/>
       <img src="https://img.shields.io/badge/Go_(Golang)-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
       <img src="https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
-      <img src="https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++"/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
       <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
     </td>
   </tr>
@@ -40,7 +40,6 @@
     <td align="center"><b>Backend & APIs</b></td>
     <td>
       <img src="https://img.shields.io/badge/.NET_9_/_10-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"/>
-      <img src="https://img.shields.io/badge/ASP.NET_Core_WebAPI-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET"/>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
       <img src="https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core"/>
       <img src="https://img.shields.io/badge/Go_Concurrency-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go Concurrency"/>
