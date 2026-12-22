@@ -101,7 +101,7 @@
 
 ---
 
-#### [BankHack — Corporate Bank AI Assistant (СберБизнес РБ)](https://github.com/NiQkir1/banchack) &nbsp;·&nbsp; `72 теста · 29/29 Live PASS`
+#### [BankHack — Corporate Bank AI Assistant (СберБизнес РБ)](https://github.com/NiQkir1/banchack) &nbsp;·&nbsp;
 Корпоративный веб-банк (BYN/USD) с Multi-Step AI-ассистентом (22 B2B-инструмента), доменной моделью `PAYDOCBY`, контуром **Zero-PII-to-LLM** (`AES-256-GCM` + Fail-Closed DLP + `LLM-as-a-Judge` в Langfuse), двухфазным HITL 2.0 подтверждением, 4-ролевым RBAC, живым поиском по дереву ЕРИП (`raschet.by`) и локальным OCR (`tesseract.js`).
 
 `.NET 9` `Angular 19` `PostgreSQL 16` `Langfuse` `Grafana / Loki` `Docker Compose` `NVIDIA NIM`
