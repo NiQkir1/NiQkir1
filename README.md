@@ -83,7 +83,7 @@
 
 ### AI / ML и FinTech
 
-#### [Дай Лапу — Fair-AI платформа пристройства животных](https://github.com/balobol229-cmd/tbank) &nbsp;·&nbsp; `Т-Банк Хакатон`
+#### [Дай Лапу — платформа пристройства животных](https://github.com/balobol229-cmd/tbank) &nbsp;·&nbsp; `Т-Банк Хакатон`
 > **Результат:** `ROC-AUC = 0.7865` (PetFinder, `14 993` анкеты) · `Exposure Gini`: `0.856 → 0.553` · Покрытие каталога: `21.0% → 73.8%`
 
 Веб-платформа и Telegram Mini App с полноэкранным свайпером (`100dvh`), прозрачным финансовым отчётом сборов и расходов, админкой приюта и авторизацией по ролям. В рекомендациях работает 3-слойный Fair-AI реранкер («Второй шанс») с онлайн-обучением Rocchio/UCB поверх 5-fold ансамбля LightGBM + CatBoost.
@@ -101,7 +101,7 @@
 
 ---
 
-#### [BankHack — Corporate Bank AI Assistant (СберБизнес РБ)](https://github.com/NiQkir1/banchack) &nbsp;·&nbsp;
+#### [BankHack — Corporate Bank AI Assistant](https://github.com/NiQkir1/banchack)
 Корпоративный веб-банк (BYN/USD) с Multi-Step AI-ассистентом (22 B2B-инструмента), доменной моделью `PAYDOCBY`, контуром **Zero-PII-to-LLM** (`AES-256-GCM` + Fail-Closed DLP + `LLM-as-a-Judge` в Langfuse), двухфазным HITL 2.0 подтверждением, 4-ролевым RBAC, живым поиском по дереву ЕРИП (`raschet.by`) и локальным OCR (`tesseract.js`).
 
 `.NET 9` `Angular 19` `PostgreSQL 16` `Langfuse` `Grafana / Loki` `Docker Compose` `NVIDIA NIM`
