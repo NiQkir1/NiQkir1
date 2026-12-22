@@ -67,13 +67,15 @@
     </td>
   </tr>
   <tr>
-    <td align="center"><b>AI, RAG & LLM</b></td>
+    <td align="center"><b>AI, ML & LLM</b></td>
     <td>
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
+      <img src="https://img.shields.io/badge/QLoRA_/_LLM_Fine--Tuning-10A37F?style=flat-square&logo=openai&logoColor=white" alt="QLoRA"/>
+      <img src="https://img.shields.io/badge/LightGBM_/_CatBoost-02569B?style=flat-square" alt="LightGBM CatBoost"/>
       <img src="https://img.shields.io/badge/RAG_Pipelines-FF6F00?style=flat-square" alt="RAG"/>
       <img src="https://img.shields.io/badge/Source_Verification-00C853?style=flat-square" alt="Verification"/>
       <img src="https://img.shields.io/badge/Docling_Parser-412991?style=flat-square" alt="Docling"/>
       <img src="https://img.shields.io/badge/Ollama-black?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
-      <img src="https://img.shields.io/badge/LLM_APIs-10A37F?style=flat-square&logo=openai&logoColor=white" alt="LLM"/>
     </td>
   </tr>
   <tr>
@@ -91,6 +93,14 @@
 ---
 
 ### 🚀 Ключевые проекты
+
+- **[🐾 Дай Лапу — Fair-AI платформа пристройства животных (Т-Банк Хакатон)](https://github.com/balobol229-cmd/tbank)**  
+  Веб-платформа и Telegram Mini App на **ASP.NET Core (.NET 10) + SQLite** с мобильным полноэкранным свайпером (`100dvh`), прозрачным финансовым отчётом сборов/расходов с чеками, админкой приюта и авторизацией по ролям. Вместо жадного CTR-ранжирования работает **3-слойный Fair-AI реранкер («Второй шанс»)** с онлайн-обучением Rocchio/UCB поверх 5-fold ансамбля **LightGBM + CatBoost** (`ROC-AUC = 0.7865` на `14 993` анкетах PetFinder), снизивший неравенство показов (`Exposure Gini`) с `0.856` до **`0.553`** и поднявший покрытие каталога с `21.0%` до **`73.8%`**.  
+  *Стек:* `.NET 10`, `SQLite`, `LightGBM`, `CatBoost`, `Python`, `Telegram Bot & Mini App`, `Docker`, `Cloudflare Tunnel`.
+
+- **[Avito NLP — Извлечение максимальной цены покупателя из диалогов торга (Тестовое задание Avito)](https://github.com/NiQkir1/avito-train)**  
+  Решение задачи посимвольного извлечения цены из реальных переписок мессенджера Авито по 4 вертикалям (`Goods`, `Transport`, `Realty`, `Services`). Преодолел потолок QA-энкодеров (`~0.905`) и достиг **`0.93880` Macro-F1** на Stepik (вплотную к оценочному потолку данных `0.945–0.955`) за счёт ансамбля из **3 семейств 4-bit QLoRA LLM** (`AvitoTech/avibe 8B`, `Qwen2.5-3B`, `Qwen3-4B`), **4 разнородных QA-энкодеров** и **2 бинарных классификаторов** с `20×5` OOF-калибровкой порогов.  
+  *Стек:* `Python`, `PyTorch`, `HuggingFace Transformers`, `PEFT / QLoRA (4-bit)`, `ruRoberta / DeBERTa`, `Jupyter`.
 
 - **[BankHack — Corporate Bank AI Assistant (СберБизнес РБ)](https://github.com/NiQkir1/banchack)**  
   Корпоративный веб/мобильный бизнес-банк в стиле СберБизнес (BYN/USD) с **Multi-Step AI-ассистентом (22 B2B-инструмента)**, доменной моделью платёжных документов `PAYDOCBY`, строгим контуром **Zero-PII-to-LLM (`AES-256-GCM` + Fail-Closed DLP + LLM-as-a-Judge в Langfuse)**, двухфазным **HITL 2.0** подтверждением, 4-ролевым RBAC, живым поиском по дереву ЕРИП (`raschet.by`), интерактивными слайдбарами в чате и локальным браузерным OCR (`tesseract.js`).  
